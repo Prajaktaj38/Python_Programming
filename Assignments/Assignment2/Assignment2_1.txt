@@ -1,0 +1,3 @@
+Enter number :  Value :  10
+ variable type :  <class 'int'>
+Memeory Address :  140720819054128
